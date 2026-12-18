@@ -1,6 +1,6 @@
 # Referral desk
 
-A local intake screen for matching someone to a group with grant rules. The groups are fictional. Nothing is saved or emailed.
+An intake screen for matching a caller to legal or community resources. The required parameters during intake are intended to ensure the referral is "warm" and the caller will be directed toward organizations that are in a position to offer real assistance. 
 
 ## Run it locally
 
